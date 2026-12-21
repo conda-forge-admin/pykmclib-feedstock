@@ -1,6 +1,6 @@
 context:
   name: pykmclib
-  version: "0.0.1"
+  version: "0.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/pykmclib/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9a5650b0f3e16e7825eac8b7cee54c6ca9abf7e8e2c1a9ed6c6702d0349e3aa9
+  sha256: 803e7c322cff401d1645892112f8a40681b6e700ebb1d862b276823c89eb8a5e
 
 build:
-  number: 1
+  number: 0
   script:
     - if: unix
       then: export CMAKE_GENERATOR=Ninja
