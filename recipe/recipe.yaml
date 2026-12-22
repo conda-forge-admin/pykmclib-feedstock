@@ -1,6 +1,6 @@
 context:
   name: pykmclib
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/pykmclib/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 803e7c322cff401d1645892112f8a40681b6e700ebb1d862b276823c89eb8a5e
+  sha256: 3e11763100e634f271644187504efa7fd57b05c7398c3e929019efba6487e99b
 
 build:
   number: 0
@@ -41,7 +41,7 @@ requirements:
     - pybind11 >=3.0
   run:
     - python
-    - numpy >=1.21    
+    - numpy >=1.21
     - hydra-core >=1.3
 
 tests:
