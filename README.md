@@ -5,13 +5,13 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pykmclib-feedst
 
 Home: https://github.com/LiuGaoyong/pykmclib
 
-Package license: GPL-3.0-or-later
+Package license: GPL-3.0-only
 
 Summary: Lattice kinetic Monte Carlo simulations (Python front end, C++ backend)
 
 Development: https://github.com/LiuGaoyong/pykmclib
 
-Documentation: https://github.com/LiuGaoyong/pykmclib
+Documentation: https://liugaoyong.github.io/pykmclib/
 
 pykmclib repackages KMCLib, the general framework for lattice kinetic Monte
 Carlo simulations, as a modern Python distribution built with
@@ -61,20 +61,6 @@ Current build status
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=30150&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pykmclib-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.13.____cp313" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_python3.14.____cp314</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=30150&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pykmclib-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.14.____cp314" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_python3.15.____cp315</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=30150&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pykmclib-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr>
