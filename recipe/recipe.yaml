@@ -12,6 +12,9 @@ source:
 
 build:
   number: 0
+  python:
+    entry_points:
+      - pykmclib = pykmclib.cli:main
   script:
     - if: unix
       then: export CMAKE_GENERATOR=Ninja
